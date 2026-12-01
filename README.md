@@ -1,10 +1,5 @@
 Currently going through a Udemy course learning how to build a kernel. Nothing special or original here just learning. Hoping to be done by the end of December.
 
+Current status is not working 
 
-How to run 
-
-Make clean 
-
-./build.sh 
-
-qemu-system-x86_64 -hda ./bin/os.bin 
+building with C but really need to find a new language that is memory safe and doesn't have LLVM embedded inside of it looking at you Rust, and Carbon. Need to look at a verticals when looking at how to best decide what to do. Thought process is build working prototype on one set of hardware. Then open source and the the Open source community do its thing with building out horizontally. I would prefer someone else do it as I'm not that talented at writing code but no one else is doing it soooo here we are having someone like me try and do it lol who put this guy in charge?
