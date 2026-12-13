@@ -77,6 +77,6 @@ void kernel_main()
 	print("Finally words on a screen");
 	idt_init();
 
-	outb(0x60, 0xff);
+
 }
 
