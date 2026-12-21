@@ -18,7 +18,7 @@ void int21h_handler()
 
 void no_interrupt_handler()
 {
-	outb(0x20, 0x20)
+	outb(0x20, 0x20);
 }
 
 void idt_zero()

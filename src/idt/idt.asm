@@ -1,6 +1,6 @@
 section .asm
 
-extern int21_handler
+extern int21h_handler
 extern no_interrupt_handler
 
 global int21h
