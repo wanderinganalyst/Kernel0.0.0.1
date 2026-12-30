@@ -1,4 +1,4 @@
-Currently going through a Udemy course learning how to build a kernel. Nothing special or original here just learning. Hoping to be done by the end of December.
+Currently going through a Udemy course learning how to build a kernel. Nothing special or original here just learning. 
 
 Current status is not working
 
